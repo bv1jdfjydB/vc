@@ -1,0 +1,6 @@
+{
+  "name": "litpro",
+  "description": "litpro - Social feed, stories, reels, messaging, voice notes, video calls & business tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
